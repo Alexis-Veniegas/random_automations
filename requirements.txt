@@ -1,0 +1,7 @@
+selenium>=4.51.0__pycache__/
+*.log
+.env
+venv/
+.venv/
+brave-debug/
+chrome-debug/
